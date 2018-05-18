@@ -6,3 +6,4 @@ For more details,and explanation, please visit:
 [https://thoughtsonprogramming.wordpress.com/2018/02/18/two-way-data-binding/](https://thoughtsonprogramming.wordpress.com/2018/02/18/two-way-data-binding/)
 
 ![Two Way Data Binding](https://i2.wp.com/thoughtsonprogramming.files.wordpress.com/2018/02/twowaydatabinding.png?ssl=1&w=450)
+
